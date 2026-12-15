@@ -67,5 +67,6 @@ The HUD shows elapsed time, the level record and the restart count. At the finis
 ## Project scope
 
 This is a portfolio case study of my contributions to the team project developed under the name Midstone. The team’s source code, original maps and game assets remain in the project repository.
+Sketchy Jump was developed as a collaborative project at Humber College under the project name Midstone. This repository showcases the game and my individual contributions to level design, map integration, checkpoint systems, item placement and time tracking.
 
 [More projects on my GitHub profile](https://github.com/P3nguin-13)
