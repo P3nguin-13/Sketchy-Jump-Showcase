@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="495" height="55" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="117">
+ <objectgroup id="1" name="Platforms">
+  <object id="1" x="0" y="1448" width="320" height="32"/>
+  <object id="2" x="460" y="1413">
+   <polygon points="0,0 100,0 88,44 12,44"/>
+  </object>
+  <object id="3" x="700" y="1388">
+   <polygon points="0,0 110,-25 110,45 0,45"/>
+  </object>
+  <object id="4" x="950" y="1338">
+   <polygon points="0,0 80,0 68,44 12,44"/>
+  </object>
+  <object id="5" x="1170" y="1298">
+   <polygon points="0,0 90,0 78,44 12,44"/>
+  </object>
+  <object id="6" x="1400" y="1268" width="260" height="32"/>
+  <object id="7" x="1800" y="1238">
+   <polygon points="0,0 100,-30 100,50 0,50"/>
+  </object>
+  <object id="8" x="2040" y="1188">
+   <polygon points="0,0 85,0 73,44 12,44"/>
+  </object>
+  <object id="9" x="2265" y="1158" width="260" height="32"/>
+  <object id="10" x="2665" y="1133">
+   <polygon points="0,0 80,0 68,44 12,44"/>
+  </object>
+  <object id="11" x="2885" y="1103">
+   <polygon points="0,0 100,-25 100,50 0,50"/>
+  </object>
+  <object id="12" x="3125" y="1058">
+   <polygon points="0,0 70,0 58,44 12,44"/>
+  </object>
+  <object id="13" x="3335" y="1028" width="240" height="32"/>
+  <object id="14" x="3715" y="1053">
+   <polygon points="0,0 80,0 68,44 12,44"/>
+  </object>
+  <object id="15" x="3935" y="1023">
+   <polygon points="0,0 100,-30 100,55 0,55"/>
+  </object>
+  <object id="16" x="4175" y="973">
+   <polygon points="0,0 70,0 58,44 12,44"/>
+  </object>
+  <object id="17" x="4385" y="948">
+   <polygon points="0,0 100,0 88,44 12,44"/>
+  </object>
+  <object id="18" x="4625" y="923" width="300" height="32"/>
+  <object id="19" name="Cloud shortcut entry" x="1780" y="1118" width="60" height="24"/>
+  <object id="20" name="Shoes shortcut landing" x="2100" y="1088" width="55" height="24"/>
+  <object id="21" name="Shortcut rejoin ramp" x="2420" y="1063">
+   <polygon points="0,0 70,-20 70,45 0,45"/>
+  </object>
+  <object id="22" name="Expert cloud route" x="3690" y="923" width="48" height="24"/>
+  <object id="23" name="Expert shoes route" x="3990" y="893" width="44" height="24"/>
+  <object id="24" name="Expert route exit" x="4290" y="868">
+   <polygon points="0,0 55,-20 55,45 0,45"/>
+  </object>
+  <object id="42" x="5055" y="888">
+   <polygon points="0,0 90,0 75,50 15,50"/>
+  </object>
+  <object id="44" x="5253" y="833">
+   <polygon points="0,0 58,-25 58,42 0,42"/>
+  </object>
+  <object id="45" x="5547" y="903">
+   <polygon points="0,0 125,25 125,55 0,55"/>
+  </object>
+  <object id="47" x="5871" y="908">
+   <polygon points="0,0 32,-20 64,0 32,42"/>
+  </object>
+  <object id="48" x="6052" y="863">
+   <polygon points="0,0 28,0 28,-18 80,-18 80,40 0,40"/>
+  </object>
+  <object id="50" x="6307" y="875">
+   <polygon points="0,0 13,-12 39,-12 52,0 39,48 13,48"/>
+  </object>
+  <object id="51" x="6557" y="860">
+   <polygon points="0,0 105,0 90,50 15,50"/>
+  </object>
+  <object id="53" x="6813" y="905" width="240" height="32"/>
+  <object id="57" x="7165" y="855">
+   <polygon points="0,0 58,-25 58,42 0,42"/>
+  </object>
+  <object id="59" x="7393" y="855">
+   <polygon points="0,0 125,25 125,55 0,55"/>
+  </object>
+  <object id="60" x="7711" y="850">
+   <polygon points="0,0 32,-20 64,0 32,42"/>
+  </object>
+  <object id="62" x="8033" y="960">
+   <polygon points="0,0 28,0 28,-18 80,-18 80,40 0,40"/>
+  </object>
+  <object id="63" x="8237" y="887">
+   <polygon points="0,0 13,-12 39,-12 52,0 39,48 13,48"/>
+  </object>
+  <object id="65" x="8481" y="867">
+   <polygon points="0,0 105,0 90,50 15,50"/>
+  </object>
+  <object id="66" x="8731" y="902">
+   <polygon points="0,0 90,-25 90,42 0,42"/>
+  </object>
+  <object id="68" x="8989" y="852" width="240" height="32"/>
+  <object id="72" x="9457" y="922">
+   <polygon points="0,0 125,25 125,55 0,55"/>
+  </object>
+  <object id="74" x="9704" y="902">
+   <polygon points="0,0 32,-20 64,0 32,42"/>
+  </object>
+  <object id="75" x="9893" y="852">
+   <polygon points="0,0 28,0 28,-18 80,-18 80,40 0,40"/>
+  </object>
+  <object id="77" x="10136" y="859">
+   <polygon points="0,0 13,-12 39,-12 52,0 39,48 13,48"/>
+  </object>
+  <object id="78" x="10374" y="824">
+   <polygon points="0,0 105,0 90,50 15,50"/>
+  </object>
+  <object id="80" x="10717" y="924">
+   <polygon points="0,0 90,-25 90,42 0,42"/>
+  </object>
+  <object id="81" x="10919" y="844">
+   <polygon points="0,0 58,25 58,55 0,55"/>
+  </object>
+  <object id="83" x="11162" y="849" width="240" height="32"/>
+  <object id="87" x="11528" y="794">
+   <polygon points="0,0 32,-20 64,0 32,42"/>
+  </object>
+  <object id="89" x="11842" y="884">
+   <polygon points="0,0 28,0 28,-18 80,-18 80,40 0,40"/>
+  </object>
+  <object id="90" x="12079" y="841">
+   <polygon points="0,0 13,-12 39,-12 52,0 39,48 13,48"/>
+  </object>
+  <object id="92" x="12241" y="796">
+   <polygon points="0,0 105,0 90,50 15,50"/>
+  </object>
+  <object id="93" x="12479" y="851">
+   <polygon points="0,0 90,-25 90,42 0,42"/>
+  </object>
+  <object id="95" x="12685" y="776">
+   <polygon points="0,0 58,25 58,55 0,55"/>
+  </object>
+  <object id="96" x="12922" y="781">
+   <polygon points="0,0 62.5,-20 125,0 62.5,42"/>
+  </object>
+  <object id="98" x="13179" y="816" width="240" height="32"/>
+  <object id="102" x="13617" y="856">
+   <polygon points="0,0 28,0 28,-18 80,-18 80,40 0,40"/>
+  </object>
+  <object id="104" x="13808" y="783">
+   <polygon points="0,0 13,-12 39,-12 52,0 39,48 13,48"/>
+  </object>
+  <object id="105" x="14077" y="863">
+   <polygon points="0,0 105,0 90,50 15,50"/>
+  </object>
+  <object id="107" x="14379" y="828">
+   <polygon points="0,0 90,-25 90,42 0,42"/>
+  </object>
+  <object id="108" x="14589" y="753">
+   <polygon points="0,0 58,25 58,55 0,55"/>
+  </object>
+  <object id="110" x="14820" y="803">
+   <polygon points="0,0 62.5,-20 125,0 62.5,42"/>
+  </object>
+  <object id="111" x="15071" y="758">
+   <polygon points="0,0 22.4,0 22.4,-18 64,-18 64,40 0,40"/>
+  </object>
+  <object id="113" x="15284" y="720" width="240" height="32"/>
+ </objectgroup>
+ <objectgroup id="2" name="Markers">
+  <object id="25" name="Spawn" x="80" y="1448">
+   <point/>
+  </object>
+  <object id="26" name="Checkpoint" x="2370" y="1138">
+   <point/>
+  </object>
+  <object id="27" name="Checkpoint" x="3450" y="1008">
+   <point/>
+  </object>
+  <object id="54" name="Checkpoint" x="6878" y="885">
+   <point/>
+  </object>
+  <object id="69" name="Checkpoint" x="9054" y="832">
+   <point/>
+  </object>
+  <object id="84" name="Checkpoint" x="11227" y="829">
+   <point/>
+  </object>
+  <object id="99" name="Checkpoint" x="13244" y="796">
+   <point/>
+  </object>
+  <object id="28" name="Finish" x="15459" y="660" width="48" height="60"/>
+ </objectgroup>
+ <objectgroup id="3" name="Items">
+  <object id="29" name="BottleCloud" x="200" y="1436">
+   <point/>
+  </object>
+  <object id="30" name="CoolShoes" x="270" y="1436">
+   <point/>
+  </object>
+  <object id="31" name="BottleCloud" x="1450" y="1256">
+   <point/>
+  </object>
+  <object id="32" name="CoolShoes" x="1530" y="1256">
+   <point/>
+  </object>
+  <object id="33" name="BottleCloud" x="1620" y="1256">
+   <point/>
+  </object>
+  <object id="34" name="CoolShoes" x="1810" y="1106">
+   <point/>
+  </object>
+  <object id="35" name="BottleCloud" x="2300" y="1146">
+   <point/>
+  </object>
+  <object id="36" name="CoolShoes" x="2470" y="1146">
+   <point/>
+  </object>
+  <object id="37" name="BottleCloud" x="3380" y="1016">
+   <point/>
+  </object>
+  <object id="38" name="CoolShoes" x="3440" y="1016">
+   <point/>
+  </object>
+  <object id="39" name="BottleCloud" x="3530" y="1016">
+   <point/>
+  </object>
+  <object id="40" name="CoolShoes" x="3705" y="911">
+   <point/>
+  </object>
+  <object id="41" name="BottleCloud" x="4420" y="936">
+   <point/>
+  </object>
+  <object id="43" name="CoolShoes" x="5100" y="876">
+   <point/>
+  </object>
+  <object id="46" name="BottleCloud" x="5609.5" y="863.5">
+   <point/>
+  </object>
+  <object id="49" name="BottleCloud" x="6092" y="810">
+   <point/>
+  </object>
+  <object id="52" name="CoolShoes" x="6609.5" y="848">
+   <point/>
+  </object>
+  <object id="55" name="BottleCloud" x="6923" y="893">
+   <point/>
+  </object>
+  <object id="56" name="CoolShoes" x="7003" y="893">
+   <point/>
+  </object>
+  <object id="58" name="BottleCloud" x="7194" y="807.5">
+   <point/>
+  </object>
+  <object id="61" name="CoolShoes" x="7743" y="818">
+   <point/>
+  </object>
+  <object id="64" name="BottleCloud" x="8263" y="823">
+   <point/>
+  </object>
+  <object id="67" name="BottleCloud" x="8776" y="854.5">
+   <point/>
+  </object>
+  <object id="70" name="BottleCloud" x="9099" y="840">
+   <point/>
+  </object>
+  <object id="71" name="CoolShoes" x="9179" y="840">
+   <point/>
+  </object>
+  <object id="73" name="BottleCloud" x="9519.5" y="882.5">
+   <point/>
+  </object>
+  <object id="76" name="BottleCloud" x="9933" y="799">
+   <point/>
+  </object>
+  <object id="79" name="CoolShoes" x="10426.5" y="812">
+   <point/>
+  </object>
+  <object id="82" name="BottleCloud" x="10948" y="804.5">
+   <point/>
+  </object>
+  <object id="85" name="BottleCloud" x="11272" y="837">
+   <point/>
+  </object>
+  <object id="86" name="CoolShoes" x="11352" y="837">
+   <point/>
+  </object>
+  <object id="88" name="CoolShoes" x="11560" y="762">
+   <point/>
+  </object>
+  <object id="91" name="BottleCloud" x="12105" y="777">
+   <point/>
+  </object>
+  <object id="94" name="BottleCloud" x="12524" y="803.5">
+   <point/>
+  </object>
+  <object id="97" name="CoolShoes" x="12984.5" y="749">
+   <point/>
+  </object>
+  <object id="100" name="BottleCloud" x="13289" y="804">
+   <point/>
+  </object>
+  <object id="101" name="CoolShoes" x="13369" y="804">
+   <point/>
+  </object>
+  <object id="103" name="BottleCloud" x="13657" y="803">
+   <point/>
+  </object>
+  <object id="106" name="CoolShoes" x="14129.5" y="851">
+   <point/>
+  </object>
+  <object id="109" name="BottleCloud" x="14618" y="713.5">
+   <point/>
+  </object>
+  <object id="112" name="BottleCloud" x="15103" y="705">
+   <point/>
+  </object>
+  <object id="115" name="BottleCloud" x="15394" y="708">
+   <point/>
+  </object>
+  <object id="116" name="CoolShoes" x="15474" y="708">
+   <point/>
+  </object>
+ </objectgroup>
+</map>

@@ -1,0 +1,33 @@
+{
+    "activeFile": "level4.tmx",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "level1.tmx": {
+            "scale": 0.75,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1600.6666666666665,
+                "y": 639.3333333333334
+            }
+        },
+        "level4.tmx": {
+            "scale": 0.03125,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 9904,
+                "y": 2736
+            }
+        }
+    },
+    "map.lastUsedFormat": "tmx",
+    "openFiles": [
+        "level1.tmx",
+        "level4.tmx"
+    ],
+    "project": "",
+    "recentFiles": [
+        "level1.tmx",
+        "level4.tmx"
+    ]
+}
