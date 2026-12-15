@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-labelledby="title">
+<title id="title">Level 4 checkpoint detail. The player returns to the platform 20 pixels below the marker.</title>
+<rect width="900" height="280" rx="14" fill="#102333"/>
+<g font-family="Arial,sans-serif" fill="#eff6ff">
+<text x="36" y="42" font-size="17" fill="#83edce" letter-spacing="2">LEVEL 04 / CHECKPOINT DETAIL</text>
+<rect x="70" y="180" width="760" height="51" rx="4" fill="#304c64"/>
+<path d="M70 180H830" stroke="#83edce" stroke-width="4"/>
+<path d="M460 140H620M460 180H620" stroke="#bccfe3" stroke-dasharray="5 5"/>
+<path d="M608 140v40m-6 -40h12m-12 40h12" stroke="#fff" fill="none"/>
+<path d="M460 140V75l55 15-55 15" fill="#ffcb76" stroke="#ffcb76" stroke-width="3"/>
+<circle cx="460" cy="140" r="7" fill="#ffcb76"/>
+<circle cx="460" cy="180" r="8" fill="#83edce"/>
+<g font-size="20"><text x="435" y="146" text-anchor="end" fill="#ffcb76">Checkpoint marker</text><text x="630" y="167">20 px</text><text x="460" y="215" text-anchor="middle">Respawn on the platform surface</text></g>
+<text x="36" y="260" fill="#bbcddd" font-size="15">Tiled map coordinates   /   X 6453.5   ·   Marker Y 924.4   ·   Landing Y 944.4</text></g></svg>
